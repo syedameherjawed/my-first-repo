@@ -1,0 +1,150 @@
+ cmd<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Cartier-inspired luxury fashion storefront demo">
+  <title>CARTIER — The Art of Elegance</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=DM+Sans:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="announcement">COMPLIMENTARY SHIPPING ON ORDERS OVER $250 <span>✦</span> THE ART OF GIVING</div>
+  <header class="header" id="top">
+    <button class="menu-toggle" id="menuToggle" aria-label="Open menu">☰</button>
+    <a class="wordmark" href="#home" aria-label="Cartier home">CARTIER<span>®</span></a>
+    <nav class="nav" id="nav">
+      <a href="#home" class="nav-link active">Home</a>
+      <a href="#men" class="nav-link">Men</a>
+      <a href="#women" class="nav-link">Women</a>
+      <a href="#glasses" class="nav-link">Glasses</a>
+      <a href="#contact" class="nav-link">Contact</a>
+      <a href="#address" class="nav-link">Address</a>
+    </nav>
+    <div class="header-actions">
+      <button class="icon-btn" id="searchToggle" aria-label="Search">⌕</button>
+      <button class="cart-btn" id="cartToggle" aria-label="Open shopping cart">BAG <span id="cartCount">0</span></button>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <video class="hero-video" autoplay muted loop playsinline poster="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=2000&q=85">
+        <!-- Replace this sample video URL with your preferred licensed fashion video. -->
+        <source src="https://videos.pexels.com/video-files/854145/854145-hd_1920_1080_30fps.mp4" type="video/mp4">
+      </video>
+      <div class="hero-shade"></div>
+      <div class="hero-content reveal">
+        <p class="eyebrow light">THE NEW SEASON · 2026</p>
+        <h1>Elegance is<br><em>an attitude.</em></h1>
+        <p class="hero-copy">Discover timeless silhouettes and modern icons, curated for every expression of style.</p>
+        <a class="outline-button" href="#collections">EXPLORE THE COLLECTION <span>↗</span></a>
+      </div>
+      <div class="hero-bottom"><span>PARIS · NEW YORK · EVERYWHERE</span><span>SCROLL TO DISCOVER ↓</span></div>
+    </section>
+
+    <section class="intro section-pad" id="collections">
+      <p class="eyebrow">A WORLD OF EXCEPTIONAL STYLE</p>
+      <h2>Designed to be<br><em>remembered.</em></h2>
+      <p class="intro-copy">A considered edit of wardrobe icons, refined essentials and statement accessories. Find the pieces that feel unmistakably yours.</p>
+      <div class="collection-grid">
+        <a class="collection-card men-card" href="#men">
+          <img src="https://images.unsplash.com/photo-1617137968427-85924c800a22?auto=format&fit=crop&w=1000&q=85" alt="Men in tailored luxury clothing">
+          <span class="collection-overlay"><small>THE MODERN GENTLEMAN</small><strong>Men</strong><b>DISCOVER ↗</b></span>
+        </a>
+        <a class="collection-card women-card" href="#women">
+          <img src="https://images.unsplash.com/photo-153910 상" alt="Women's fashion collection" onerror="this.src='https://images.unsplash.com/photo-1483985988355-763728e1935b?auto=format&fit=crop&w=1000&q=85'">
+          <span class="collection-overlay"><small>EFFORTLESS SOPHISTICATION</small><strong>Women</strong><b>DISCOVER ↗</b></span>
+        </a>
+        <a class="collection-card glasses-card" href="#glasses">
+          <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=1000&q=85" alt="Luxury sunglasses">
+          <span class="collection-overlay"><small>THE FINISHING TOUCH</small><strong>Eyewear</strong><b>DISCOVER ↗</b></span>
+        </a>
+      </div>
+    </section>
+
+    <section class="editorial">
+      <div class="editorial-image">
+        <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1400&q=85" alt="Fashion editorial model">
+      </div>
+      <div class="editorial-text">
+        <p class="eyebrow">THE CARTIER EDIT</p>
+        <h2>Quiet luxury.<br><em>Bold presence.</em></h2>
+        <p>Thoughtful details. Beautiful proportions. Pieces made to move with you, season after season.</p>
+        <a href="#men" class="text-link">DISCOVER THE EDIT <span>↗</span></a>
+      </div>
+    </section>
+
+    <section class="products-section section-pad" id="men">
+      <div class="section-heading">
+        <div><p class="eyebrow">A STUDY IN REFINEMENT</p><h2>For <em>him.</em></h2></div>
+        <a href="#men-products" class="text-link">VIEW ALL MEN <span>↗</span></a>
+      </div>
+      <div class="product-grid" id="men-products">
+        <article class="product-card"><div class="product-image"><img src="https://images.unsplash.com/photo-1598033129183-c4f50c736f10?auto=format&fit=crop&w=800&q=85" alt="Men's white shirt"><span class="product-tag">NEW</span><button class="quick-add" data-id="m1">ADD TO BAG +</button></div><div class="product-info"><div><h3>Signature Oxford Shirt</h3><p>Ivory · Tailored fit</p></div><strong>$180</strong></div></article>
+        <article class="product-card"><div class="product-image"><img src="https://images.unsplash.com/photo-1591047139829-d91aecb6caea?auto=format&fit=crop&w=800&q=85" alt="Men's tailored jacket"><button class="quick-add" data-id="m2">ADD TO BAG +</button></div><div class="product-info"><div><h3>Modern Tailored Jacket</h3><p>Sand · Wool blend</p></div><strong>$420</strong></div></article>
+        <article class="product-card"><div class="product-image"><img src="https://images.unsplash.com/photo-1618354691373-d851c5c3a990?auto=format&fit=crop&w=800&q=85" alt="Men's premium t-shirt"><button class="quick-add" data-id="m3">ADD TO BAG +</button></div><div class="product-info"><div><h3>Essential Logo Tee</h3><p>Black · Organic cotton</p></div><strong>$95</strong></div></article>
+        <article class="product-card"><div class="product-image"><img src="https://images.unsplash.com/photo-1618354691229-88d47f285158?auto=format&fit=crop&w=800&q=85" alt="Men's knitwear"><button class="quick-add" data-id="m4">ADD TO BAG +</button></div><div class="product-info"><div><h3>Cashmere Knit</h3><p>Charcoal · Soft-touch</p></div><strong>$260</strong></div></article>
+      </div>
+    </section>
+
+    <section class="women-section section-pad" id="women">
+      <div class="section-heading">
+        <div><p class="eyebrow">GRACE IN EVERY DETAIL</p><h2>For <em>her.</em></h2></div>
+        <a href="#women-products" class="text-link">VIEW ALL WOMEN <span>↗</span></a>
+      </div>
+      <div class="product-grid" id="women-products">
+        <article class="product-card"><div class="product-image"><img src="https://images.unsplash.com/photo-1595777457583-95e059d581b8?auto=format&fit=crop&w=800&q=85" alt="Elegant women's dress"><span class="product-tag">BESTSELLER</span><button class="quick-add" data-id="w1">ADD TO BAG +</button></div><div class="product-info"><div><h3>Evening Silhouette Dress</h3><p>Black · Fluid drape</p></div><strong>$350</strong></div></article>
+        <article class="product-card"><div class="product-image"><img src="https://images.unsplash.com/photo-1548624149-fb3c8b7c9f7b?auto=format&fit=crop&w=800&q=85" alt="Women's tailored outfit"><button class="quick-add" data-id="w2">ADD TO BAG +</button></div><div class="product-info"><div><h3>City Tailored Blazer</h3><p>Oat · Relaxed fit</p></div><strong>$390</strong></div></article>
+        <article class="product-card"><div class="product-image"><img src="https://images.unsplash.com/photo-1584917865442-de89df76afd3?auto=format&fit=crop&w=800&q=85" alt="Luxury handbag"><button class="quick-add" data-id="w3">ADD TO BAG +</button></div><div class="product-info"><div><h3>Mini Evening Bag</h3><p>Tan · Structured</p></div><strong>$295</strong></div></article>
+        <article class="product-card"><div class="product-image"><img src="https://images.unsplash.com/photo-1551232864-3f0890e580d9?auto=format&fit=crop&w=800&q=85" alt="Women's fashion top"><button class="quick-add" data-id="w4">ADD TO BAG +</button></div><div class="product-info"><div><h3>Silk Essential Top</h3><p>Cream · Pure silk</p></div><strong>$210</strong></div></article>
+      </div>
+    </section>
+
+    <section class="glasses-section" id="glasses">
+      <div class="glasses-photo"><img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=1400&q=85" alt="Designer sunglasses"></div>
+      <div class="glasses-copy"><p class="eyebrow light">SEE THE WORLD DIFFERENTLY</p><h2>Iconic<br><em>perspective.</em></h2><p>Eyewear that frames more than a face. Discover statement shapes and timeless finishing touches.</p><a href="#glasses-products" class="outline-button">EXPLORE EYEWEAR <span>↗</span></a></div>
+    </section>
+    <section class="products-section section-pad" id="glasses-products">
+      <div class="section-heading"><div><p class="eyebrow">THE EYEWEAR COLLECTION</p><h2>Shades of <em>you.</em></h2></div></div>
+      <div class="product-grid three-grid">
+        <article class="product-card"><div class="product-image"><img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&w=800&q=85" alt="Classic black sunglasses"><button class="quick-add" data-id="g1">ADD TO BAG +</button></div><div class="product-info"><div><h3>Classic Noir Frames</h3><p>Black · UV protection</p></div><strong>$220</strong></div></article>
+        <article class="product-card"><div class="product-image"><img src="https://images.unsplash.com/photo-1572635196237-14b3f281503f?auto=format&fit=crop&w=800&q=85" alt="Modern sunglasses"><button class="quick-add" data-id="g2">ADD TO BAG +</button></div><div class="product-info"><div><h3>Golden Hour Aviators</h3><p>Gold · Gradient lens</p></div><strong>$245</strong></div></article>
+        <article class="product-card"><div class="product-image"><img src="https://images.unsplash.com/photo-1473496169904-658ba7c44d8a?auto=format&fit=crop&w=800&q=85" alt="Luxury eyewear"><button class="quick-add" data-id="g3">ADD TO BAG +</button></div><div class="product-info"><div><h3>Modern Statement</h3><p>Tortoise · UV protection</p></div><strong>$230</strong></div></article>
+      </div>
+    </section>
+
+    <section class="quote-band"><p class="eyebrow">A PERSONAL SIGNATURE</p><h2>“Style is a way to say<br><em>who you are.”</em></h2><span>THE ART OF EVERYDAY ELEGANCE</span></section>
+
+    <section class="contact-section section-pad" id="contact">
+      <div class="contact-intro"><p class="eyebrow">WE WOULD LOVE TO HEAR FROM YOU</p><h2>Let's start<br><em>a conversation.</em></h2><p>Questions about a collection, an order or a gift? Our team is here to help.</p></div>
+      <form class="contact-form" id="contactForm">
+        <label>Your name<input type="text" placeholder="Full name" required></label>
+        <label>Email address<input type="email" placeholder="name@example.com" required></label>
+        <label>How can we help?<textarea rows="4" placeholder="Write your message..." required></textarea></label>
+        <button class="dark-button" type="submit">SEND MESSAGE <span>↗</span></button>
+        <p class="form-message" id="formMessage"></p>
+      </form>
+    </section>
+
+    <section class="address-section" id="address">
+      <div><p class="eyebrow light">COME SAY HELLO</p><h2>Visit our<br><em>world.</em></h2><p class="address-note">Store address placeholder — add your boutique's real address here.</p><p class="address-lines">Luxury Fashion Boutique<br>Main Boulevard, Lahore, Pakistan<br>Mon – Sat · 11:00 AM – 9:00 PM</p><a class="text-link light-link" href="https://www.google.com/maps/search/?api=1&query=Main+Boulevard+Lahore" target="_blank" rel="noopener">OPEN MAPS ↗</a></div>
+      <div class="map-panel"><div class="map-pin">✦</div><span>YOUR BOUTIQUE LOCATION</span><small>Update this section with your store address.</small></div>
+    </section>
+  </main>
+
+  <footer class="footer"><a class="wordmark footer-logo" href="#home">CARTIER<span>®</span></a><p>THE ART OF ELEGANCE</p><div class="footer-links"><a href="#men">Men</a><a href="#women">Women</a><a href="#glasses">Eyewear</a><a href="#contact">Contact</a></div><small>© 2026 Fashion Store Demo. Unofficial concept website, not affiliated with Cartier.</small></footer>
+
+  <div class="search-panel" id="searchPanel"><button class="close-search" id="closeSearch">×</button><label for="siteSearch">WHAT ARE YOU LOOKING FOR?</label><input id="siteSearch" type="search" placeholder="Search collection..."><p>Try: shirt, dress, glasses</p></div>
+  <div class="drawer-backdrop" id="drawerBackdrop"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="Shopping cart">
+    <div class="drawer-head"><h2>Your Bag <span id="drawerCount">(0)</span></h2><button id="closeCart" aria-label="Close cart">×</button></div>
+    <div class="cart-items" id="cartItems"><p class="empty-cart">Your bag is waiting for something beautiful.</p></div>
+    <div class="cart-bottom"><div class="subtotal"><span>Subtotal</span><strong id="cartTotal">$0</strong></div><p>Shipping and taxes calculated at checkout.</p><button class="dark-button checkout-button" id="checkoutButton">CONTINUE TO CHECKOUT ↗</button><small>Demo checkout — no real payment is collected.</small></div>
+  </aside>
+  <div class="toast" id="toast">Added to your bag</div>
+  <script src="script.js"></script>
+</body>
+</html>
